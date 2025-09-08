@@ -1,6 +1,6 @@
-# Horta-Inteligente
+# Horta-Inteligente-Delta
 
-🌱 Horta Inteligente: Automação para Amantes de Plantas
+🌱 Horta Inteligente Delta: Automação para Amantes de Plantas
 
 Visão Geral do Projeto
 
@@ -12,7 +12,7 @@ Tive essa ideia para os amantes de plantas como eu rs... Que têm uma vida agita
 
 Funcionalidades: 
 
-O sistema "Horta Inteligente" será capaz de:
+O sistema "Horta Inteligente Delta" será capaz de:
 
 Monitoramento de Umidade: Sensores de umidade de solo verificam o nível de água em tempo real, garantindo que as plantas nunca fiquem com sede ou excessivamente regadas.
 
