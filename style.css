@@ -1,0 +1,89 @@
+/* Estilos gerais para a página inteira */
+body {
+    font-family: Arial, sans-serif; /* Define a fonte */
+    background-color: #f0f4f0; /* Um verde bem clarinho para o fundo */
+    color: #333; /* Cor do texto principal (cinza escuro) */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centraliza tudo horizontalmente */
+}
+
+/* Estilo do cabeçalho */
+header {
+    background-color: #4CAF50; /* Verde principal */
+    color: white; /* Texto branco */
+    padding: 1rem;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Uma pequena sombra */
+}
+
+/* Estilo do contêiner principal das plantas */
+.plant-container {
+    display: flex; /* Usa Flexbox para alinhar os cartões */
+    flex-wrap: wrap; /* Permite que os cartões quebrem a linha */
+    justify-content: center; /* Centraliza os cartões na linha */
+    padding: 2rem;
+    gap: 1.5rem; /* Espaço entre os cartões */
+}
+
+/* Estilo de cada cartão de planta */
+.plant-card {
+    background-color: white;
+    border-radius: 8px; /* Cantos arredondados */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Sombra mais forte */
+    padding: 1.5rem;
+    width: 250px;
+    text-align: center;
+    transition: transform 0.2s; /* Animação suave ao passar o mouse */
+}
+
+.plant-card:hover {
+    transform: translateY(-5px); /* Move o cartão um pouco para cima */
+}
+
+.plant-card img {
+    max-width: 100px; /* Garante que a imagem não seja muito grande */
+    margin-bottom: 1rem;
+}
+
+.plant-card h2 {
+    margin-top: 0;
+    color: #2e7d32; /* Um tom de verde mais escuro para o nome da planta */
+}
+
+/* Estilo do botão */
+.plant-card button {
+    background-color: #388E3C; /* Verde para o botão */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer; /* Muda o cursor para uma "mãozinha" */
+    font-size: 1rem;
+    transition: background-color 0.2s;
+}
+
+.plant-card button:hover {
+    background-color: #1b5e20; /* Escurece o botão ao passar o mouse */
+}
+
+/* Estilos para o status da planta (VAI MUDAR COM JAVASCRIPT) */
+.status-thirsty {
+    color: #d32f2f; /* Vermelho para "com sede" */
+    font-weight: bold;
+}
+
+.status-happy {
+    color: #388E3C; /* Verde para "feliz" */
+    font-weight: bold;
+}
+
+/* Estilo do rodapé */
+footer {
+    margin-top: 2rem;
+    padding: 1rem;
+    color: #ff0000;
+}
