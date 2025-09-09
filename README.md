@@ -1,16 +1,22 @@
-# Horta-Inteligente-Delta
-
-🌱 Horta Inteligente Delta: Automação para Amantes de Plantas
+🌱 Horta Inteligente Delta: Automação e Impacto Social
 
 Visão Geral do Projeto
 
 Este projeto é uma iniciativa para o desenvolvimento de uma horta 100% inteligente e autônoma, projetada para cuidar de plantas de forma eficiente e sem a necessidade de intervenção humana constante. O objetivo é criar um sistema que monitora, diagnostica e trata as necessidades das plantas, garantindo que elas prosperem.
 
-Motivação:
+Motivação
 
-Tive essa ideia para os amantes de plantas como eu rs... Que têm uma vida agitada, este sistema oferece a tranquilidade de saber que suas plantas estão sempre recebendo os cuidados ideais. A visão é criar uma solução que simplifique a jardinagem e a torne acessível a todos, utilizando a tecnologia para replicar as condições perfeitas para o crescimento.
+Inicialmente concebido para amantes de plantas, o projeto evoluiu para uma missão com foco social. A visão principal é implantar este sistema em escolas no interior do Amazonas, onde o acesso a verduras e alimentos frescos é frequentemente limitado. Ao automatizar a agricultura, a Horta Inteligente Delta pode ajudar a:
 
-Funcionalidades: 
+Promover a Segurança Alimentar: Fornecer às comunidades escolares uma fonte sustentável e confiável de alimentos nutritivos.
+
+Educar a Nova Geração: Servir como uma ferramenta pedagógica viva, ensinando biologia, tecnologia e responsabilidade ambiental de forma prática e interativa.
+
+Capacitar Comunidades: Reduzir a carga de trabalho manual na jardinagem, permitindo que as pessoas se concentrem em outras atividades.
+
+Além de sua missão social, o sistema oferece a tranquilidade de saber que as plantas estão sempre recebendo os cuidados ideais, tornando a jardinagem acessível a todos, utilizando a tecnologia para replicar as condições perfeitas para o crescimento.
+
+Funcionalidades
 
 O sistema "Horta Inteligente Delta" será capaz de:
 
@@ -25,6 +31,7 @@ Tratamento Autônomo: Aciona sistemas de irrigação ou de aplicação de fertil
 Notificações Inteligentes: Envia alertas ao usuário sobre a saúde das plantas e as ações realizadas pelo sistema.
 
 Tecnologias Utilizadas
+
 Este projeto utiliza uma abordagem de hardware e software para a automação.
 
 Hardware:
@@ -39,17 +46,17 @@ Bombas de água ou sistemas de irrigação.
 
 Software:
 
-JavaScript para a lógica de monitoramento e interação (Em fase de ajustes rs..)..
+JavaScript para a lógica de monitoramento e interação (em fase de ajustes).
 
-Plataforma de backend para armazenamento de dados e envio de notificações (futura implementação rs..).
+Plataforma de backend para armazenamento de dados e envio de notificações (futura implementação).
 
-Interface de usuário web ou mobile para visualização dos dados (futura implementação rs..)..
+Interface de usuário web ou mobile para visualização dos dados (futura implementação).
 
-Status do Projeto:
+Status do Projeto
 
 O projeto encontra-se atualmente em fase de Desenvolvimento. O protótipo está sendo construído, com foco na integração dos sensores com o Arduino e no desenvolvimento da lógica de tratamento inicial.
 
-Como Contribuir:
+Como Contribuir
 
 Contribuições são muito bem-vindas! Se você é um desenvolvedor, engenheiro de hardware ou simplesmente um entusiasta de plantas, sinta-se à vontade para:
 
@@ -63,6 +70,7 @@ Fazer um commit das suas mudanças (git commit -m 'Adiciona nova funcionalidade'
 
 Enviar para a sua branch (git push origin feature/minha-feature).
 
+Abrir um Pull Request.
 
 Autor
 https://github.com/RodrigoDevDelta
